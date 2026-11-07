@@ -1,0 +1,158 @@
+{
+    "hostname": "Ubuntu",
+    "interfaces": [
+        {
+            "ifindex": 1,
+            "ifname": "lo",
+            "flags": [
+                "LOOPBACK",
+                "UP",
+                "LOWER_UP"
+            ],
+            "mtu": 65536,
+            "qdisc": "noqueue",
+            "operstate": "UNKNOWN",
+            "linkmode": "DEFAULT",
+            "group": "default",
+            "txqlen": 1000,
+            "link_type": "loopback",
+            "address": "00:00:00:00:00:00",
+            "broadcast": "00:00:00:00:00:00"
+        },
+        {
+            "ifindex": 2,
+            "ifname": "enp0s3",
+            "flags": [
+                "BROADCAST",
+                "MULTICAST",
+                "UP",
+                "LOWER_UP"
+            ],
+            "mtu": 1500,
+            "qdisc": "fq_codel",
+            "operstate": "UP",
+            "linkmode": "DEFAULT",
+            "group": "default",
+            "txqlen": 1000,
+            "link_type": "ether",
+            "address": "08:00:27:ba:98:3d",
+            "broadcast": "ff:ff:ff:ff:ff:ff",
+            "altnames": [
+                "enx080027ba983d"
+            ]
+        }
+    ],
+    "addresses": [
+        {
+            "ifindex": 1,
+            "ifname": "lo",
+            "flags": [
+                "LOOPBACK",
+                "UP",
+                "LOWER_UP"
+            ],
+            "mtu": 65536,
+            "qdisc": "noqueue",
+            "operstate": "UNKNOWN",
+            "group": "default",
+            "txqlen": 1000,
+            "link_type": "loopback",
+            "address": "00:00:00:00:00:00",
+            "broadcast": "00:00:00:00:00:00",
+            "addr_info": [
+                {
+                    "family": "inet",
+                    "local": "127.0.0.1",
+                    "prefixlen": 8,
+                    "scope": "host",
+                    "label": "lo",
+                    "valid_life_time": 4294967295,
+                    "preferred_life_time": 4294967295
+                },
+                {
+                    "family": "inet6",
+                    "local": "::1",
+                    "prefixlen": 128,
+                    "scope": "host",
+                    "noprefixroute": true,
+                    "valid_life_time": 4294967295,
+                    "preferred_life_time": 4294967295
+                }
+            ]
+        },
+        {
+            "ifindex": 2,
+            "ifname": "enp0s3",
+            "flags": [
+                "BROADCAST",
+                "MULTICAST",
+                "UP",
+                "LOWER_UP"
+            ],
+            "mtu": 1500,
+            "qdisc": "fq_codel",
+            "operstate": "UP",
+            "group": "default",
+            "txqlen": 1000,
+            "link_type": "ether",
+            "address": "08:00:27:ba:98:3d",
+            "broadcast": "ff:ff:ff:ff:ff:ff",
+            "altnames": [
+                "enx080027ba983d"
+            ],
+            "addr_info": [
+                {
+                    "family": "inet",
+                    "local": "10.0.2.15",
+                    "prefixlen": 24,
+                    "broadcast": "10.0.2.255",
+                    "scope": "global",
+                    "dynamic": true,
+                    "noprefixroute": true,
+                    "label": "enp0s3",
+                    "valid_life_time": 83481,
+                    "preferred_life_time": 83481
+                },
+                {
+                    "family": "inet6",
+                    "local": "fd17:625c:f037:2:a00:27ff:feba:983d",
+                    "prefixlen": 64,
+                    "scope": "global",
+                    "dynamic": true,
+                    "noprefixroute": true,
+                    "valid_life_time": 86264,
+                    "preferred_life_time": 14264
+                },
+                {
+                    "family": "inet6",
+                    "local": "fe80::a00:27ff:feba:983d",
+                    "prefixlen": 64,
+                    "scope": "link",
+                    "noprefixroute": true,
+                    "valid_life_time": 4294967295,
+                    "preferred_life_time": 4294967295
+                }
+            ]
+        }
+    ],
+    "routes": [
+        {
+            "dst": "default",
+            "gateway": "10.0.2.2",
+            "dev": "enp0s3",
+            "protocol": "dhcp",
+            "prefsrc": "10.0.2.15",
+            "metric": 100,
+            "flags": []
+        },
+        {
+            "dst": "10.0.2.0/24",
+            "dev": "enp0s3",
+            "protocol": "kernel",
+            "scope": "link",
+            "prefsrc": "10.0.2.15",
+            "metric": 100,
+            "flags": []
+        }
+    ]
+}
